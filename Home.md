@@ -1,4 +1,9 @@
-How to use:
+# Introduction
+
+-
+
+# How to use
+
 * Buy Raspberry Pi 
 * Print Case from here:
 * Print Connection panel from here:
@@ -9,9 +14,14 @@ How to use:
 * Run start script follow instructions
 * You now have a fully functional IOT Device that can be easily used
 
-List of component compatible with this project
+# List of compatible components
+
 * Button 43-bj
 * Led 33333
 * Temp and humidty sensors
  DHT-11 
  DHT-22
+
+# Boards supported
+
+BCM is required.
