@@ -16,10 +16,10 @@ Date: 15.03.2017
 
 ### Structure
 
-# Kaffemaskin-statestikk-måler
+(rabling)
 
-## Components
-
-* Raspberry Pi
-* Water Flow Sensor
-* Resistors from 5v => 3.3v
+* Mail-sending
+* Capture upon motion
+* Analyze picture captured
+** Feature: Ignore (people)
+** Feature: Ignore (cats, dogs, wtfs)
