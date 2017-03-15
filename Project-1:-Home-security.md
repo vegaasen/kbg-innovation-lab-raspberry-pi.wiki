@@ -18,8 +18,13 @@ Date: 15.03.2017
 
 (rabling)
 
+* Temperatur ute
+* Og anna drit
+* Røyk-sensor
+* Brann-sensor
+* Gass-sensor
 * Mail-sending
 * Capture upon motion
-* Analyze picture captured
-** Feature: Ignore (people)
-** Feature: Ignore (cats, dogs, wtfs)
+** Analyze picture captured
+*** Feature: Ignore (people)
+*** Feature: Ignore (cats, dogs, wtfs)
