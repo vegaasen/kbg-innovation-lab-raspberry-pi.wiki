@@ -15,11 +15,11 @@ Neverendingproject.com
 
 * Raspberry Pi
 * Camera
-** 5 mp?
-** 8 mp?
-** Night vision?
+* * 5 mp?
+* * 8 mp?
+* * Night vision?
 * Trigger-point
-** IR-Motion sensor
+* * IR-Motion sensor
 
 # Code
 
