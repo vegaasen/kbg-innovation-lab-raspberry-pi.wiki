@@ -15,7 +15,7 @@ Neverendingproject.com
 
 * Raspberry Pi
 * Camera
- * 5 mp?
+   * 5 mp?
  * 8 mp?
  * Night vision?
 * Trigger-point
