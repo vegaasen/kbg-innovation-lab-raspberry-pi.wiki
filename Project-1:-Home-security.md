@@ -1,8 +1,17 @@
-# Project 1: Home security
+Project 1: Home security
+========================
 
 Date: 15.03.2017
 
-## Components
+# Introduction
+
+Protection and services for your everyday home. (lol)
+
+# Type
+
+Neverendingproject.com
+
+# Components
 
 * Raspberry Pi
 * Camera
@@ -12,9 +21,9 @@ Date: 15.03.2017
 * Trigger-point
 ** IR-Motion sensor
 
-## Code
+# Code
 
-### Structure
+## Structure
 
 (rabling)
 
